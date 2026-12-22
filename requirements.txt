@@ -1,7 +1,7 @@
 torchao==0.10.0
 safetensors
 git+https://github.com/huggingface/diffusers@f6b6a7181eb44f0120b29cd897c129275f366c2a
-transformers==4.57.3
+transformers==5.25.0
 lycoris-lora==1.8.3
 flatten_json
 pyyaml
